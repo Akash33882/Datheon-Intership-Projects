@@ -1,0 +1,20 @@
+# Python environments
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+
+# API secrets
+.env
+.env.*
+!.env.example
+
+# Local database
+chroma_db/
+
+# Personal PDF documents
+docs/*.pdf
+
+# Editor and OS files
+.vscode/
+.DS_Store

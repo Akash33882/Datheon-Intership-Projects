@@ -1,0 +1,5 @@
+INVOICE DETAILS
+
+Priya bought an HP laptop for Rs. 62000
+from Computer World on 20 November 2026.
+Invoice ID: INV2050.
